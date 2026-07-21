@@ -1,0 +1,229 @@
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.typing h1{
+  text-align: center;
+  padding-bottom: 20px;
+  color: aqua;
+  font-family: monospace;       /* gives a typing look */
+  overflow: hidden;             /* hide the overflow */
+  white-space: nowrap;          /* keep text in a single line */
+  border-right: 3px solid aqua; /* cursor effect */
+  width: 0;                     /* initial width 0 */
+  animation: typing 3s steps(18) forwards, blink 0.7s step-end infinite;
+}
+
+/* Typing animation */
+@keyframes typing {
+  from { width: 0; }
+  to { width: 23ch; } /* length of your text in characters */
+}
+
+/* Blinking cursor */
+@keyframes blink {
+  50% { border-color:transparent; }
+}
+
+/* About Section */
+.about-section {
+  padding: 40px 0;
+  background: #0d1b2a;
+  color: #e6f1ff;
+}
+
+/* Intro + Photo */
+.about-sec-1 {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 40px;
+  background-color: #0f2236;
+    background: #0f2236;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+.about-sec-1 p{
+    margin: 20px 0;
+  line-height: 1.6;
+  color: #dcdcdc;
+}
+
+.about-image img {
+  max-width: 250px;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto;
+}
+
+.about-content i {
+  font-size: 22px;
+  color: #00b4d8;
+}
+
+.about-content h3 {
+  margin: 10px 0;
+  color: #a8d8ff;
+}
+
+/* Three Cards */
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+/* Cards Styling */
+.about-card {
+  background: #0f2236;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+.about-card h4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #00b4d8;
+  margin-bottom: 12px;
+}
+
+.about-card ul {
+  list-style: disc inside;
+  padding-left: 0;
+  margin: 0;
+}
+
+.about-card ul ul {
+  list-style: circle inside;
+  margin-left: 15px;
+  margin-top: 5px;
+}
+
+.about-card li + li {
+  margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .about-sec-1 {
+    flex-direction: column-reverse; /* Content below image */
+    text-align: center;
+  }
+
+  .about-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* About Section */
+.about-section {
+  padding: 40px 0;
+  background: #0d1b2a;
+  color: #e6f1ff;
+}
+
+/* Intro + Photo */
+.about-sec-1 {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap; /* allows image + content to wrap on smaller screens */
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.about-image {
+  flex: 0 0 auto; /* prevent image from stretching */
+  max-width: 250px;
+  width: 100%;
+  text-align: center;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 250px;
+  border-radius: 50%;
+  display: block;
+}
+
+/* Content */
+.about-content {
+  flex: 1 1 300px; /* flexible width, min 300px */
+}
+
+.about-content i {
+  font-size: 22px;
+  color: #00b4d8;
+}
+
+.about-content h3 {
+  margin: 10px 0;
+  color: #a8d8ff;
+}
+
+/* Three Cards */
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+/* Cards Styling */
+.about-card {
+  background: #0f2236;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+.about-card h4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #00b4d8;
+  margin-bottom: 12px;
+}
+
+.about-card ul {
+  list-style: disc inside;
+  padding-left: 0;
+  margin: 0;
+}
+
+.about-card ul ul {
+  list-style: circle inside;
+  margin-left: 15px;
+  margin-top: 5px;
+}
+
+.about-card li + li {
+  margin-top: 10px;
+}
+
+/* Responsive */
+/* Responsive */
+@media (max-width: 900px) {
+  .about-sec-1 {
+    flex-direction: column-reverse; /* content below image */
+    text-align: center;
+  }
+
+  /* Stack cards vertically on mobile */
+  .about-grid {
+    grid-template-columns: 1fr; /* single column */
+    gap: 20px;
+  }
+}

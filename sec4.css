@@ -1,0 +1,125 @@
+/* ===================== Projects Section ===================== */
+#projects {
+  padding: 60px 20px;
+  background-color: #0f172a; /* Dark navy background */
+  color: #fff;
+  text-align: center;
+}
+
+#projects h2 {
+  font-size: 2.2rem;
+  margin-bottom: 40px;
+  color: #cff9ff;
+  font-weight: 600;
+}
+
+/* ===================== Grid Layout ===================== */
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ===================== Project Card ===================== */
+.project-1,
+.project-2 {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 20px;
+  color: #cff9ff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 220px;
+  background-color: #07203b;
+  transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-1:hover,
+.project-2:hover {
+  transform: translateY(-10px);
+  background-color: #114866;
+  color: #b6ccee;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* ===================== Project Info ===================== */
+.project-info h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.project-info p {
+  font-size: 0.9rem;
+  margin: 10px 0;
+  line-height: 1.4;
+}
+
+/* ===================== Tags ===================== */
+.tags {
+  margin: 10px 0;
+}
+
+.tags span {
+  background: rgba(200, 250, 255, 0.2); /* Light cyan */
+  color: #cff9ff;
+  padding: 4px 10px;
+  border-radius: 6px;
+  margin: 3px;
+  font-size: 0.8rem;
+  display: inline-block;
+}
+
+/* ===================== Buttons ===================== */
+.project-links a {
+  text-decoration: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  margin-right: 10px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.code-btn {
+  background-color: rgba(0, 0, 0, 0.2);
+  color: #fff;
+}
+
+.code-btn:hover {
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.demo-btn {
+  background-color: rgba(255, 255, 255, 0.3);
+  color: #fff;
+}
+
+.demo-btn:hover {
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+/* ===================== Responsive Adjustments ===================== */
+@media (max-width: 768px) {
+  #projects h2 {
+    font-size: 1.8rem;
+  }
+
+  .project-info h3 {
+    font-size: 1.1rem;
+  }
+
+  .project-info p {
+    font-size: 0.85rem;
+  }
+
+  .project-links a {
+    padding: 5px 10px;
+    font-size: 0.8rem;
+  }
+}
+

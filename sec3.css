@@ -1,0 +1,85 @@
+/* ===================== Skills Section ===================== */
+.skills-section {
+  padding: 60px 20px;
+  background-color: #0f172a; /* ✅ MATCHES projects */
+  color: white;
+  text-align: center;
+}
+
+.skills-section h2 {
+  font-size: 2.2rem;
+  margin-bottom: 40px;
+  color: #cff9ff;
+  font-weight: 600;
+}
+
+/* ===================== Grid Layout ===================== */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ===================== Skill Card ===================== */
+.skills-card {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 20px;
+  min-height: 180px;
+  background-color: #07203b; /* same as project cards */
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  transition: transform 0.3s ease,
+              background-color 0.3s ease,
+              color 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.skills-card:hover {
+  transform: translateY(-10px);
+  background-color: #114866;
+  color: #b6ccee;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* ===================== Skill Info ===================== */
+.skills-card h4 {
+  margin: 0 0 12px 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #00ffff;
+}
+
+.skills-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.skills-card ul li {
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+  color: #b2ebf2;
+}
+
+/* ===================== Responsive ===================== */
+@media (max-width: 768px) {
+  .skills-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .skills-card h4 {
+    font-size: 1.1rem;
+  }
+
+  .skills-card ul li {
+    font-size: 0.85rem;
+  }
+}
